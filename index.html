@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Apply for G&G Marketing's free web redesign offer. Submit your live website link and a screenshot for review."
+    />
+    <title>Free Web Redesign Offer | G&amp;G Marketing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="G and G Marketing">
+          <img src="./assets/gg-logo.svg" alt="G&amp;G Marketing logo" />
+          <span>G&amp;G Marketing</span>
+        </a>
+        <a class="header-link" href="#submission-form">Send Your Website</a>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Free Web Redesign Offer</p>
+            <h1>Send your website for a sharper, modern, conversion-focused redesign review.</h1>
+            <p class="hero-text">
+              If your site looks dated, feels unclear, or is not helping you convert visitors
+              into real business, G&amp;G Marketing is opening a limited redesign intake for
+              selected brands.
+            </p>
+            <div class="hero-meta" aria-label="Offer summary">
+              <p>
+                <strong>Deadline</strong>
+                <span>Submit before May 1, 2026.</span>
+              </p>
+              <p>
+                <strong>What to send</strong>
+                <span>Your live website link and a screenshot of the current site.</span>
+              </p>
+            </div>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#submission-form">Submit My Website</a>
+              <a class="button button-secondary" href="#what-you-get">See What’s Included</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="offer-art">
+              <p class="offer-kicker">G&amp;G Marketing</p>
+              <p class="offer-stack">
+                <span>FREE</span>
+                <span>WEB REDESIGN</span>
+                <span>OFFER</span>
+              </p>
+              <p class="offer-date">1st May</p>
+            </div>
+            <img
+              class="founder-portrait"
+              src="./assets/offer-founder-hero.png"
+              alt="G&amp;G Marketing founder in a confident crossed-arm pose"
+              decoding="async"
+            />
+          </div>
+        </section>
+
+        <section class="section section-lines" id="what-you-get">
+          <div class="section-intro">
+            <p class="eyebrow">What You Get</p>
+            <h2>A direct expert review of your current website and redesign potential.</h2>
+          </div>
+          <div class="line-grid" role="list" aria-label="Offer benefits">
+            <article role="listitem">
+              <h3>Modern visual direction</h3>
+              <p>
+                A clearer premium look that better reflects your brand and improves first
+                impressions.
+              </p>
+            </article>
+            <article role="listitem">
+              <h3>Conversion-focused structure</h3>
+              <p>
+                Stronger page flow, messaging clarity, and action points designed to help
+                visitors take the next step.
+              </p>
+            </article>
+            <article role="listitem">
+              <h3>Practical growth recommendations</h3>
+              <p>
+                Insight into what is weakening your current website and what should change
+                first.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section-split" id="who-should-apply">
+          <div>
+            <p class="eyebrow">Best Fit</p>
+            <h2>This offer is for businesses that already have a website but know it needs work.</h2>
+          </div>
+          <div class="criteria-list">
+            <p>Your website is live and publicly accessible.</p>
+            <p>You want a more professional and trustworthy online presence.</p>
+            <p>You need a redesign that supports sales, inquiries, or lead generation.</p>
+            <p>You can share both the live link and a screenshot of the current site.</p>
+          </div>
+        </section>
+
+        <section class="section section-form" id="submit">
+          <div class="section-intro">
+            <p class="eyebrow">Submission Form</p>
+            <h2>Send your details and we’ll review your website submission.</h2>
+            <p class="section-copy">
+              Only complete submissions are accepted. Website links must start with
+              <code>https://</code>, and screenshots must be image files.
+            </p>
+          </div>
+
+          <form
+            id="submission-form"
+            class="submission-form"
+            action="/api/web-redesign-submissions"
+            method="POST"
+            enctype="multipart/form-data"
+            novalidate
+          >
+            <label for="full-name">
+              Full name
+              <input
+                id="full-name"
+                name="fullName"
+                type="text"
+                autocomplete="name"
+                minlength="2"
+                maxlength="120"
+                required
+              />
+            </label>
+
+            <label for="email-address">
+              Email address
+              <input
+                id="email-address"
+                name="email"
+                type="email"
+                autocomplete="email"
+                maxlength="160"
+                required
+              />
+            </label>
+
+            <label for="website-url">
+              Website link
+              <input
+                id="website-url"
+                name="websiteUrl"
+                type="url"
+                inputmode="url"
+                placeholder="https://website.com"
+                pattern="https:\/\/(?:www\.)?[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)+(?:[\/?#].*)?"
+                title="Enter the full website address starting with https://"
+                maxlength="2048"
+                required
+              />
+            </label>
+
+            <label class="file-label" for="website-screenshot">
+              Website screenshot
+              <span class="field-note">PNG, JPG, or WEBP up to 10MB.</span>
+              <input
+                id="website-screenshot"
+                name="screenshot"
+                type="file"
+                accept="image/png,image/jpeg,image/webp"
+                required
+              />
+              <span class="file-name" data-file-name>No file selected yet.</span>
+            </label>
+
+            <label for="redesign-goals">
+              What needs improvement?
+              <textarea
+                id="redesign-goals"
+                name="goals"
+                rows="5"
+                minlength="40"
+                maxlength="2000"
+                placeholder="Tell us what feels outdated, unclear, or underperforming on your current website."
+                required
+              ></textarea>
+            </label>
+
+            <label class="honeypot" aria-hidden="true" tabindex="-1">
+              Leave this field empty
+              <input name="company" type="text" autocomplete="off" tabindex="-1" />
+            </label>
+
+            <div class="form-actions">
+              <button class="button button-primary" type="submit" data-submit-button>
+                Send Submission
+              </button>
+              <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>G&amp;G Marketing</p>
+        <a href="mailto:info@ggmarketing.co.ke">info@ggmarketing.co.ke</a>
+        <a href="https://ggmarketing.co.ke" target="_blank" rel="noopener noreferrer">
+          ggmarketing.co.ke
+        </a>
+      </footer>
+    </div>
+  </body>
+</html>
